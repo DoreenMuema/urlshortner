@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: url-service
+  datasource:
+    url: jdbc:h2:mem:urlservice;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  base-url: http://localhost:8080
